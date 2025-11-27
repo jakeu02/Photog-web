@@ -34,7 +34,7 @@ import street3 from './assets/images/str_3.jpeg'
 import street4 from './assets/images/str_4.jpeg'
 
 import image1 from './assets/images/adv2.jpg'
-import image2 from './assets/images/adv2.jpg' 
+import image2 from './assets/images/adv5.jpeg' 
 import image3 from './assets/images/adv3.jpg'
 import image4 from './assets/images/adv4.jpg'
 

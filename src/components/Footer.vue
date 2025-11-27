@@ -123,7 +123,7 @@
             
             <!-- Copyright -->
             <div class="text-gray-400 text-sm text-center md:text-left">
-              <p>&copy; {{ currentYear }} Jonathan Davis Photography. All rights reserved.</p>
+              <p>&copy; {{ currentYear }} Renz Photography. All rights reserved.</p>
               <p class="mt-1">Crafted with <i class="fas fa-heart text-pink-500 animate-pulse"></i> and creativity</p>
             </div>
             
@@ -168,13 +168,10 @@ export default {
         { name: "About", href: "#about" },
         { name: "Contact", href: "#contact" },
         { name: "Gallery", href: "#gallery" },
-        { name: "Blog", href: "#blog" }
       ],
       services: [
         "Portrait Photography",
-        "Wedding Photography", 
         "Event Coverage",
-        "Commercial Shoots",
         "Photo Editing",
         "Creative Direction"
       ]

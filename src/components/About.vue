@@ -42,25 +42,25 @@
             
             <!-- Floating Stats -->
             <div class="absolute -top-4 -right-4 bg-gradient-to-r from-pink-500 to-purple-500 text-white px-4 py-2 rounded-full font-bold text-sm shadow-lg transform rotate-12 animate-float">
-              5+ Years
+              1 Year
             </div>
             <div class="absolute -bottom-4 -left-4 bg-gradient-to-r from-cyan-500 to-blue-500 text-white px-4 py-2 rounded-full font-bold text-sm shadow-lg transform -rotate-12 animate-float-delayed">
-              500+ Projects
+              100+ Projects
             </div>
           </div>
           
           <!-- Social Proof -->
           <div class="flex justify-center lg:justify-start space-x-6 mb-8">
             <div class="text-center">
-              <div class="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-pink-400 to-cyan-400 animate-count">1000+</div>
+              <div class="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-pink-400 to-cyan-400 animate-count">500+</div>
               <div class="text-sm text-gray-400 uppercase tracking-wider">Happy Clients</div>
             </div>
             <div class="text-center">
-              <div class="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-pink-400 animate-count">50+</div>
+              <div class="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-pink-400 animate-count">5+</div>
               <div class="text-sm text-gray-400 uppercase tracking-wider">Awards</div>
             </div>
             <div class="text-center">
-              <div class="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-purple-400 animate-count">10+</div>
+              <div class="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-purple-400 animate-count">4+</div>
               <div class="text-sm text-gray-400 uppercase tracking-wider">Countries</div>
             </div>
           </div>
